@@ -1,0 +1,214 @@
+body {
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden;
+  font-family: Arial, sans-serif;
+  background: black;
+}
+
+.app {
+  min-height: 100vh;
+  background: linear-gradient(to bottom, #0f0c29, #302b63, #24243e);
+  position: relative;
+  overflow: hidden;
+  color: white;
+}
+
+/* INTRO */
+
+.intro {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: black;
+  color: white;
+  font-size: 40px;
+}
+
+/* STARS */
+
+.stars {
+  width: 100%;
+  height: 100%;
+  position: absolute;
+
+  background-image:
+    radial-gradient(white 1px, transparent 1px);
+
+  background-size: 50px 50px;
+  opacity: 0.3;
+}
+
+/* FLOATING HEARTS */
+
+.hearts {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+}
+
+.heart {
+  position: absolute;
+  font-size: 30px;
+}
+
+/* CONTENT */
+
+.content {
+  position: relative;
+  z-index: 10;
+  text-align: center;
+  padding-top: 80px;
+  padding-bottom: 50px;
+}
+
+h1 {
+  font-size: 60px;
+}
+
+h2 {
+  font-size: 35px;
+}
+
+.paragraph {
+  font-size: 22px;
+  line-height: 1.8;
+  max-width: 700px;
+  margin: auto;
+  margin-top: 30px;
+}
+
+/* SLIDESHOW */
+
+.slideshow {
+  margin-top: 40px;
+}
+
+.slideshow img {
+  width: 350px;
+  height: 450px;
+  object-fit: cover;
+  border-radius: 20px;
+  border: 4px solid white;
+  box-shadow: 0 0 30px rgba(255,255,255,0.5);
+}
+
+/* BUTTON */
+
+.loveButton {
+  margin-top: 40px;
+  padding: 15px 35px;
+  border: none;
+  border-radius: 50px;
+  background: #ff1493;
+  color: white;
+  font-size: 20px;
+  font-weight: bold;
+  cursor: pointer;
+
+  display: flex;
+  align-items: center;
+  gap: 10px;
+
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* POPUP */
+
+.popup {
+  position: fixed;
+  top: 0;
+  left: 0;
+
+  width: 100%;
+  height: 100%;
+
+  background: rgba(0,0,0,0.7);
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  z-index: 100;
+}
+
+.popupContent {
+  background: white;
+  color: black;
+
+  padding: 40px;
+
+  border-radius: 20px;
+
+  max-width: 600px;
+  width: 90%;
+
+  position: relative;
+
+  text-align: center;
+}
+
+.popupContent p {
+  font-size: 20px;
+  line-height: 1.8;
+}
+
+.closeBtn {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+
+  border: none;
+  background: none;
+
+  cursor: pointer;
+}
+
+/* HEART CURSOR */
+
+.cursor-heart {
+  position: absolute;
+  pointer-events: none;
+
+  animation: float 1s linear forwards;
+
+  font-size: 20px;
+
+  z-index: 9999;
+}
+
+@keyframes float {
+  0% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+
+  100% {
+    opacity: 0;
+    transform: translateY(-30px);
+  }
+}
+
+/* MOBILE */
+
+@media (max-width: 768px) {
+  h1 {
+    font-size: 40px;
+  }
+
+  h2 {
+    font-size: 28px;
+  }
+
+  .paragraph {
+    font-size: 18px;
+    padding: 20px;
+  }
+
+  .slideshow img {
+    width: 280px;
+    height: 380px;
+  }
+}
